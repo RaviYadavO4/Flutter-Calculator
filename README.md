@@ -1,8 +1,8 @@
 # 🧮 Flutter Calculator
 
-![Flutter](https://shields.io)
-![Dart](https://shields.io)
-![Platform](https://shields.io)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20iOS-green))
 
 A clean, responsive, and cross-platform **Calculator** application built with **Flutter** and **Dart**. Designed with an intuitive keypad layout and smooth arithmetic expression evaluation across mobile, web, and desktop platforms.
 
@@ -82,7 +82,7 @@ Follow these steps to run the project locally:
 ## 👨‍💻 Author
 
 **Ravi Yadav**
-- GitHub: [@RaviYadavO4](https://github.com)
+- GitHub: [@RaviYadavO4](https://github.com/RaviYadavO4)
 
 ---
 
