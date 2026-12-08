@@ -11,7 +11,7 @@ A clean, responsive, and cross-platform **Calculator** application built with **
 ## 📱 App Preview
 
 <p align="center">
-  <img src="https://github.com" alt="Flutter Calculator Screenshot" width="300" />
+  <img src="https://github.com/RaviYadavO4/Flutter-Calculator.git" alt="Flutter Calculator Screenshot" width="300" />
 </p>
 
 ---
@@ -59,7 +59,7 @@ Follow these steps to run the project locally:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/RaviYadavO4/Flutter-Calculator.git
    ```
 
 2. **Navigate to the project directory:**
